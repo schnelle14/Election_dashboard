@@ -1,6 +1,6 @@
 {
  "source": "https://www.rnz.co.nz/news/election-2026-results/electorates",
- "sourceUpdatedAt": "2026-11-07T13:23:20.000Z",
+ "sourceUpdatedAt": null,
  "parser": "flight",
  "electorates": [
   {
@@ -11,13 +11,13 @@
    "isKey": false,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Chlöe Swarbrick",
    "party": "Greens",
    "partyShort": "GRE",
    "colour": "#2BA53E",
    "isIndependent": false,
-   "margin": 2831
+   "margin": 4723
   },
   {
    "id": 2,
@@ -27,13 +27,13 @@
    "isKey": false,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Tracey McLellan",
    "party": "Labour",
    "partyShort": "LAB",
    "colour": "#EE2C3A",
    "isIndependent": false,
-   "margin": 2261
+   "margin": 3020
   },
   {
    "id": 3,
@@ -43,13 +43,13 @@
    "isKey": false,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Christopher Luxon",
    "party": "National",
    "partyShort": "NAT",
    "colour": "#1E99EA",
    "isIndependent": false,
-   "margin": 13073
+   "margin": 13984
   },
   {
    "id": 4,
@@ -59,13 +59,13 @@
    "isKey": false,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "George Hampton",
    "party": "Labour",
    "partyShort": "LAB",
    "colour": "#EE2C3A",
    "isIndependent": false,
-   "margin": 2632
+   "margin": 3346
   },
   {
    "id": 5,
@@ -75,13 +75,13 @@
    "isKey": false,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Reuben Davidson",
    "party": "Labour",
    "partyShort": "LAB",
    "colour": "#EE2C3A",
    "isIndependent": false,
-   "margin": 9012
+   "margin": 10336
   },
   {
    "id": 6,
@@ -91,13 +91,13 @@
    "isKey": false,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Scott Simpson",
    "party": "National",
    "partyShort": "NAT",
    "colour": "#1E99EA",
    "isIndependent": false,
-   "margin": 14932
+   "margin": 16213
   },
   {
    "id": 7,
@@ -107,13 +107,13 @@
    "isKey": false,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Rachel Brooking",
    "party": "Labour",
    "partyShort": "LAB",
    "colour": "#EE2C3A",
    "isIndependent": false,
-   "margin": 8718
+   "margin": 9524
   },
   {
    "id": 8,
@@ -123,13 +123,13 @@
    "isKey": false,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Dana Kirkpatrick",
    "party": "National",
    "partyShort": "NAT",
    "colour": "#1E99EA",
    "isIndependent": false,
-   "margin": 5325
+   "margin": 5573
   },
   {
    "id": 9,
@@ -139,13 +139,13 @@
    "isKey": false,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Erica Stanford",
    "party": "National",
    "partyShort": "NAT",
    "colour": "#1E99EA",
    "isIndependent": false,
-   "margin": 13819
+   "margin": 15321
   },
   {
    "id": 10,
@@ -155,13 +155,13 @@
    "isKey": false,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "David Seymour",
    "party": "ACT",
    "partyShort": "ACT",
    "colour": "#EE2796",
    "isIndependent": false,
-   "margin": 2044
+   "margin": 2592
   },
   {
    "id": 11,
@@ -171,13 +171,13 @@
    "isKey": false,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Carmel Sepuloni",
    "party": "Labour",
    "partyShort": "LAB",
    "colour": "#EE2C3A",
    "isIndependent": false,
-   "margin": 6940
+   "margin": 8555
   },
   {
    "id": 12,
@@ -187,13 +187,13 @@
    "isKey": false,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
-   "candidate": "Ryan Hamilton",
-   "party": "National",
-   "partyShort": "NAT",
-   "colour": "#1E99EA",
+   "status": "official",
+   "candidate": "Georgie Dansey",
+   "party": "Labour",
+   "partyShort": "LAB",
+   "colour": "#EE2C3A",
    "isIndependent": false,
-   "margin": 456
+   "margin": 173
   },
   {
    "id": 13,
@@ -203,13 +203,13 @@
    "isKey": true,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Tama Potaka",
    "party": "National",
    "partyShort": "NAT",
    "colour": "#1E99EA",
    "isIndependent": false,
-   "margin": 2181
+   "margin": 2270
   },
   {
    "id": 65,
@@ -219,13 +219,13 @@
    "isKey": false,
    "isMaori": true,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Hana-Rawhiti Maipi-Clarke",
    "party": "Te Pāti Māori",
    "partyShort": "TPM",
    "colour": "#A40808",
    "isIndependent": false,
-   "margin": 10441
+   "margin": 13425
   },
   {
    "id": 14,
@@ -235,13 +235,13 @@
    "isKey": false,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Phil Twyford",
    "party": "Labour",
    "partyShort": "LAB",
    "colour": "#EE2C3A",
    "isIndependent": false,
-   "margin": 6213
+   "margin": 7638
   },
   {
    "id": 15,
@@ -251,13 +251,13 @@
    "isKey": false,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Ginny Andersen",
    "party": "Labour",
    "partyShort": "LAB",
    "colour": "#EE2C3A",
    "isIndependent": false,
-   "margin": 889
+   "margin": 1485
   },
   {
    "id": 66,
@@ -267,13 +267,13 @@
    "isKey": false,
    "isMaori": true,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Cushla Tangaere-Manuel",
    "party": "Labour",
    "partyShort": "LAB",
    "colour": "#EE2C3A",
    "isIndependent": false,
-   "margin": 3132
+   "margin": 3117
   },
   {
    "id": 16,
@@ -283,13 +283,13 @@
    "isKey": false,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Hamish Campbell",
    "party": "National",
    "partyShort": "NAT",
    "colour": "#1E99EA",
    "isIndependent": false,
-   "margin": 6712
+   "margin": 7220
   },
   {
    "id": 17,
@@ -299,13 +299,13 @@
    "isKey": false,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Penny Simmonds",
    "party": "National",
    "partyShort": "NAT",
    "colour": "#1E99EA",
    "isIndependent": false,
-   "margin": 9615
+   "margin": 10365
   },
   {
    "id": 18,
@@ -315,13 +315,13 @@
    "isKey": false,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Stuart Smith",
    "party": "National",
    "partyShort": "NAT",
    "colour": "#1E99EA",
    "isIndependent": false,
-   "margin": 8018
+   "margin": 8629
   },
   {
    "id": 19,
@@ -331,13 +331,13 @@
    "isKey": false,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Jessica Rowe",
    "party": "National",
    "partyShort": "NAT",
    "colour": "#1E99EA",
    "isIndependent": false,
-   "margin": 12592
+   "margin": 13903
   },
   {
    "id": 20,
@@ -347,13 +347,13 @@
    "isKey": true,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Tim Costley",
    "party": "National",
    "partyShort": "NAT",
    "colour": "#1E99EA",
    "isIndependent": false,
-   "margin": 2077
+   "margin": 1701
   },
   {
    "id": 21,
@@ -363,13 +363,13 @@
    "isKey": false,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Barbara Edmonds",
    "party": "Labour",
    "partyShort": "LAB",
    "colour": "#EE2C3A",
    "isIndependent": false,
-   "margin": 9297
+   "margin": 13410
   },
   {
    "id": 23,
@@ -379,13 +379,13 @@
    "isKey": false,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Arena Williams",
    "party": "Labour",
    "partyShort": "LAB",
    "colour": "#EE2C3A",
    "isIndependent": false,
-   "margin": 10973
+   "margin": 15143
   },
   {
    "id": 24,
@@ -395,13 +395,13 @@
    "isKey": true,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Greg Fleming",
    "party": "National",
    "partyShort": "NAT",
    "colour": "#1E99EA",
    "isIndependent": false,
-   "margin": 2952
+   "margin": 2626
   },
   {
    "id": 25,
@@ -411,13 +411,13 @@
    "isKey": true,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Helen White",
    "party": "Labour",
    "partyShort": "LAB",
    "colour": "#EE2C3A",
    "isIndependent": false,
-   "margin": 4678
+   "margin": 6018
   },
   {
    "id": 26,
@@ -427,13 +427,13 @@
    "isKey": false,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Tom Rutherford",
    "party": "National",
    "partyShort": "NAT",
    "colour": "#1E99EA",
    "isIndependent": false,
-   "margin": 14059
+   "margin": 15393
   },
   {
    "id": 27,
@@ -443,13 +443,13 @@
    "isKey": false,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Michael Wood",
    "party": "Labour",
    "partyShort": "LAB",
    "colour": "#EE2C3A",
    "isIndependent": false,
-   "margin": 262
+   "margin": 1128
   },
   {
    "id": 22,
@@ -459,13 +459,13 @@
    "isKey": false,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Lydia Sosene",
    "party": "Labour",
    "partyShort": "LAB",
    "colour": "#EE2C3A",
    "isIndependent": false,
-   "margin": 11970
+   "margin": 15010
   },
   {
    "id": 28,
@@ -475,13 +475,13 @@
    "isKey": false,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Katie Nimon",
    "party": "National",
    "partyShort": "NAT",
    "colour": "#1E99EA",
    "isIndependent": false,
-   "margin": 6847
+   "margin": 7378
   },
   {
    "id": 29,
@@ -491,13 +491,13 @@
    "isKey": false,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Blair Cameron",
    "party": "National",
    "partyShort": "NAT",
    "colour": "#1E99EA",
    "isIndependent": false,
-   "margin": 1210
+   "margin": 1083
   },
   {
    "id": 30,
@@ -507,13 +507,13 @@
    "isKey": false,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "David MacLeod",
    "party": "National",
    "partyShort": "NAT",
    "colour": "#1E99EA",
    "isIndependent": false,
-   "margin": 7788
+   "margin": 8107
   },
   {
    "id": 31,
@@ -523,13 +523,13 @@
    "isKey": false,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Simon Watts",
    "party": "National",
    "partyShort": "NAT",
    "colour": "#1E99EA",
    "isIndependent": false,
-   "margin": 11151
+   "margin": 12571
   },
   {
    "id": 32,
@@ -539,13 +539,13 @@
    "isKey": false,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Dan Bidois",
    "party": "National",
    "partyShort": "NAT",
    "colour": "#1E99EA",
    "isIndependent": false,
-   "margin": 3064
+   "margin": 3205
   },
   {
    "id": 33,
@@ -555,13 +555,13 @@
    "isKey": false,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Grant McCallum",
    "party": "National",
    "partyShort": "NAT",
    "colour": "#1E99EA",
    "isIndependent": false,
-   "margin": 7942
+   "margin": 8685
   },
   {
    "id": 35,
@@ -571,13 +571,13 @@
    "isKey": false,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Simeon Brown",
    "party": "National",
    "partyShort": "NAT",
    "colour": "#1E99EA",
    "isIndependent": false,
-   "margin": 13691
+   "margin": 14765
   },
   {
    "id": 36,
@@ -587,13 +587,13 @@
    "isKey": false,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Tangi Utikere",
    "party": "Labour",
    "partyShort": "LAB",
    "colour": "#EE2C3A",
    "isIndependent": false,
-   "margin": 2933
+   "margin": 3500
   },
   {
    "id": 37,
@@ -603,13 +603,13 @@
    "isKey": false,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Emma Chatterton",
    "party": "National",
    "partyShort": "NAT",
    "colour": "#1E99EA",
    "isIndependent": false,
-   "margin": 8394
+   "margin": 9022
   },
   {
    "id": 38,
@@ -619,13 +619,13 @@
    "isKey": false,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Matthew Paul",
    "party": "National",
    "partyShort": "NAT",
    "colour": "#1E99EA",
    "isIndependent": false,
-   "margin": 10437
+   "margin": 11535
   },
   {
    "id": 39,
@@ -635,13 +635,13 @@
    "isKey": false,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "James Meager",
    "party": "National",
    "partyShort": "NAT",
    "colour": "#1E99EA",
    "isIndependent": false,
-   "margin": 13917
+   "margin": 14909
   },
   {
    "id": 40,
@@ -651,13 +651,13 @@
    "isKey": false,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Suze Redmayne",
    "party": "National",
    "partyShort": "NAT",
    "colour": "#1E99EA",
    "isIndependent": false,
-   "margin": 5506
+   "margin": 6393
   },
   {
    "id": 41,
@@ -667,13 +667,13 @@
    "isKey": false,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Chris Hipkins",
    "party": "Labour",
    "partyShort": "LAB",
    "colour": "#EE2C3A",
    "isIndependent": false,
-   "margin": 14424
+   "margin": 16582
   },
   {
    "id": 42,
@@ -683,13 +683,13 @@
    "isKey": false,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Todd McClay",
    "party": "National",
    "partyShort": "NAT",
    "colour": "#1E99EA",
    "isIndependent": false,
-   "margin": 5301
+   "margin": 5531
   },
   {
    "id": 43,
@@ -699,13 +699,13 @@
    "isKey": false,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Nicola Grigg",
    "party": "National",
    "partyShort": "NAT",
    "colour": "#1E99EA",
    "isIndependent": false,
-   "margin": 13941
+   "margin": 15330
   },
   {
    "id": 44,
@@ -715,13 +715,13 @@
    "isKey": false,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Joseph Mooney",
    "party": "National",
    "partyShort": "NAT",
    "colour": "#1E99EA",
    "isIndependent": false,
-   "margin": 11484
+   "margin": 12421
   },
   {
    "id": 45,
@@ -731,13 +731,13 @@
    "isKey": false,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Ingrid Leary",
    "party": "Labour",
    "partyShort": "LAB",
    "colour": "#EE2C3A",
    "isIndependent": false,
-   "margin": 4798
+   "margin": 5189
   },
   {
    "id": 46,
@@ -747,13 +747,13 @@
    "isKey": false,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Rima Nakhle",
    "party": "National",
    "partyShort": "NAT",
    "colour": "#1E99EA",
    "isIndependent": false,
-   "margin": 1487
+   "margin": 459
   },
   {
    "id": 48,
@@ -763,13 +763,13 @@
    "isKey": false,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Barbara Kuriger",
    "party": "National",
    "partyShort": "NAT",
    "colour": "#1E99EA",
    "isIndependent": false,
-   "margin": 12031
+   "margin": 13386
   },
   {
    "id": 49,
@@ -779,13 +779,13 @@
    "isKey": false,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Louise Upston",
    "party": "National",
    "partyShort": "NAT",
    "colour": "#1E99EA",
    "isIndependent": false,
-   "margin": 13052
+   "margin": 14309
   },
   {
    "id": 50,
@@ -795,13 +795,13 @@
    "isKey": false,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Sam Uffindell",
    "party": "National",
    "partyShort": "NAT",
    "colour": "#1E99EA",
    "isIndependent": false,
-   "margin": 10274
+   "margin": 11735
   },
   {
    "id": 68,
@@ -811,13 +811,13 @@
    "isKey": false,
    "isMaori": true,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Debbie Ngarewa-Packer",
    "party": "Te Pāti Māori",
    "partyShort": "TPM",
    "colour": "#A40808",
    "isIndependent": false,
-   "margin": 3841
+   "margin": 4798
   },
   {
    "id": 69,
@@ -827,13 +827,13 @@
    "isKey": true,
    "isMaori": true,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Aperahama Edwards",
    "party": "Te Pāti Māori",
    "partyShort": "TPM",
    "colour": "#A40808",
    "isIndependent": false,
-   "margin": 436
+   "margin": 583
   },
   {
    "id": 70,
@@ -843,7 +843,7 @@
    "isKey": true,
    "isMaori": true,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Mananui Ramsden",
    "party": "Labour",
    "partyShort": "LAB",
@@ -859,13 +859,13 @@
    "isKey": false,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Catherine Wedd",
    "party": "National",
    "partyShort": "NAT",
    "colour": "#1E99EA",
    "isIndependent": false,
-   "margin": 8933
+   "margin": 9596
   },
   {
    "id": 47,
@@ -875,13 +875,13 @@
    "isKey": false,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Mahesh Muralidhar",
    "party": "National",
    "partyShort": "NAT",
    "colour": "#1E99EA",
    "isIndependent": false,
-   "margin": 5356
+   "margin": 5924
   },
   {
    "id": 67,
@@ -891,13 +891,13 @@
    "isKey": false,
    "isMaori": true,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Oriini Kaipara",
    "party": "Te Pāti Māori",
    "partyShort": "TPM",
    "colour": "#A40808",
    "isIndependent": false,
-   "margin": 7498
+   "margin": 9350
   },
   {
    "id": 52,
@@ -907,13 +907,13 @@
    "isKey": false,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Cameron Brewer",
    "party": "National",
    "partyShort": "NAT",
    "colour": "#1E99EA",
    "isIndependent": false,
-   "margin": 8967
+   "margin": 10050
   },
   {
    "id": 71,
@@ -923,13 +923,13 @@
    "isKey": false,
    "isMaori": true,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Rawiri Waititi",
    "party": "Te Pāti Māori",
    "partyShort": "TPM",
    "colour": "#A40808",
    "isIndependent": false,
-   "margin": 2274
+   "margin": 2636
   },
   {
    "id": 53,
@@ -939,13 +939,13 @@
    "isKey": false,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Tim van de Molen",
    "party": "National",
    "partyShort": "NAT",
    "colour": "#1E99EA",
    "isIndependent": false,
-   "margin": 12576
+   "margin": 13501
   },
   {
    "id": 54,
@@ -955,13 +955,13 @@
    "isKey": false,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Matt Doocey",
    "party": "National",
    "partyShort": "NAT",
    "colour": "#1E99EA",
    "isIndependent": false,
-   "margin": 11283
+   "margin": 12391
   },
   {
    "id": 55,
@@ -971,13 +971,13 @@
    "isKey": false,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
-   "candidate": "Mike Butterick",
-   "party": "National",
-   "partyShort": "NAT",
-   "colour": "#1E99EA",
+   "status": "official",
+   "candidate": "Kieran McAnulty",
+   "party": "Labour",
+   "partyShort": "LAB",
+   "colour": "#EE2C3A",
    "isIndependent": false,
-   "margin": 139
+   "margin": 81
   },
   {
    "id": 57,
@@ -987,13 +987,13 @@
    "isKey": false,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Miles Anderson",
    "party": "National",
    "partyShort": "NAT",
    "colour": "#1E99EA",
    "isIndependent": false,
-   "margin": 8352
+   "margin": 9000
   },
   {
    "id": 56,
@@ -1003,13 +1003,13 @@
    "isKey": false,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Vanushi Walters",
    "party": "Labour",
    "partyShort": "LAB",
    "colour": "#EE2C3A",
    "isIndependent": false,
-   "margin": 2675
+   "margin": 3350
   },
   {
    "id": 58,
@@ -1019,13 +1019,13 @@
    "isKey": false,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
-   "candidate": "Craig Renney",
-   "party": "Labour",
-   "partyShort": "LAB",
-   "colour": "#EE2C3A",
+   "status": "official",
+   "candidate": "Julie Anne Genter",
+   "party": "Greens",
+   "partyShort": "GRE",
+   "colour": "#2BA53E",
    "isIndependent": false,
-   "margin": 140
+   "margin": 1610
   },
   {
    "id": 59,
@@ -1035,13 +1035,13 @@
    "isKey": false,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Tamatha Paul",
    "party": "Greens",
    "partyShort": "GRE",
    "colour": "#2BA53E",
    "isIndependent": false,
-   "margin": 3006
+   "margin": 5589
   },
   {
    "id": 60,
@@ -1051,13 +1051,13 @@
    "isKey": false,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Katie Milne",
    "party": "National",
    "partyShort": "NAT",
    "colour": "#1E99EA",
    "isIndependent": false,
-   "margin": 6601
+   "margin": 7218
   },
   {
    "id": 61,
@@ -1067,13 +1067,13 @@
    "isKey": false,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Carl Bates",
    "party": "National",
    "partyShort": "NAT",
    "colour": "#1E99EA",
    "isIndependent": false,
-   "margin": 6748
+   "margin": 7084
   },
   {
    "id": 62,
@@ -1083,13 +1083,13 @@
    "isKey": false,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Mark Mitchell",
    "party": "National",
    "partyShort": "NAT",
    "colour": "#1E99EA",
    "isIndependent": false,
-   "margin": 15368
+   "margin": 16709
   },
   {
    "id": 63,
@@ -1099,13 +1099,13 @@
    "isKey": false,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Lloyd Budd",
    "party": "National",
    "partyShort": "NAT",
    "colour": "#1E99EA",
    "isIndependent": false,
-   "margin": 1092
+   "margin": 685
   },
   {
    "id": 64,
@@ -1115,13 +1115,13 @@
    "isKey": false,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Dominik Yanzick",
    "party": "Labour",
    "partyShort": "LAB",
    "colour": "#EE2C3A",
    "isIndependent": false,
-   "margin": 1935
+   "margin": 2823
   },
   {
    "id": 34,
@@ -1131,14 +1131,14 @@
    "isKey": false,
    "isMaori": false,
    "percentCounted": 100.0,
-   "status": "final",
+   "status": "official",
    "candidate": "Jenny Salesa",
    "party": "Labour",
    "partyShort": "LAB",
    "colour": "#EE2C3A",
    "isIndependent": false,
-   "margin": 10558
+   "margin": 13262
   }
  ],
- "scrapedAt": "2026-11-07T13:23:59Z"
+ "scrapedAt": "2026-11-27T08:10:47Z"
 }
